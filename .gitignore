@@ -1,0 +1,10 @@
+halmet-detection-main/
+halmet-detection-main.zip
+video.mp4
+video1.mp4
+video2.mp4
+output.avi
+images/
+annotations/
+__pycache__/
+*.pyc
